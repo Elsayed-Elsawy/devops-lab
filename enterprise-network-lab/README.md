@@ -59,3 +59,10 @@ FortiGate policy and NAT · VLANs and inter-VLAN routing · DHCP relay
 · Active Directory, DNS and DHCP on Windows Server · Linux static
 networking · Nmap scanning and remediation
 
+
+## Screenshots
+
+![Apache default page](apache-default-page.png)
+
+![Custom page](apache-custom-page.png)
+
