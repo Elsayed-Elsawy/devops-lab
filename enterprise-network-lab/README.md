@@ -60,9 +60,16 @@ FortiGate policy and NAT · VLANs and inter-VLAN routing · DHCP relay
 networking · Nmap scanning and remediation
 
 
+## Related LinkedIn lab posts
+
+- [FortiGate HA + Dual Core + OSPF + Active Directory](https://www.linkedin.com/feed/update/urn:li:activity:7540929391267037184/)
+- [SSL VPN Remote Access on FortiGate](https://www.linkedin.com/feed/update/urn:li:activity:7540594673329999872/)
+- [Mini Enterprise Data Center](https://www.linkedin.com/feed/update/urn:li:activity:7541647527016656897/)
+- [IPsec Site-to-Site VPN Between HQ and Branch](https://www.linkedin.com/feed/update/urn:li:activity:7540553236508868609/)
+- [From Scanning to Remediation: A Hands-On VAPT Lab](https://www.linkedin.com/feed/update/urn:li:activity:7542507672319782912/)
+
 ## Screenshots
 
 ![Apache default page](apache-default-page.png)
 
 ![Custom page](apache-custom-page.png)
-
