@@ -67,6 +67,7 @@ networking · Nmap scanning and remediation
 - [Mini Enterprise Data Center](https://www.linkedin.com/feed/update/urn:li:activity:7541647527016656897/)
 - [IPsec Site-to-Site VPN Between HQ and Branch](https://www.linkedin.com/feed/update/urn:li:activity:7540553236508868609/)
 - [From Scanning to Remediation: A Hands-On VAPT Lab](https://www.linkedin.com/feed/update/urn:li:activity:7542507672319782912/)
+- [MediCore Smart Hospital](https://www.linkedin.com/feed/update/urn:li:activity:7538113342687731712/)
 
 ## Screenshots
 
