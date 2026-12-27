@@ -74,3 +74,6 @@ networking · Nmap scanning and remediation
 ![Apache default page](apache-default-page.png)
 
 ![Custom page](apache-custom-page.png)
+
+![Linux monitoring](linux-monitoring.png)
+
