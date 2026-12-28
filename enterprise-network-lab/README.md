@@ -80,3 +80,10 @@ Nmap scanning and remediation
 ![Custom page](apache-custom-page.png)
 
 ![Linux monitoring](linux-monitoring.png)
+
+## Rocky Linux (Red Hat family)
+
+I added Rocky Linux 9 to the same topology, beside Ubuntu, to learn the Red Hat family hands-on. I installed the web server with `dnf` (package name `httpd`), enabled it with systemctl, and opened my custom page from the Windows client across VLANs.
+
+- Ubuntu: `apt`, package `apache2`
+- Rocky: `dnf`, package `httpd`
