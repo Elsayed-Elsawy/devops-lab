@@ -25,3 +25,4 @@ Now adding Cloud and DevOps to my skills.
 ## Goal
 Networking + Cloud + DevOps
 Building modern, automated, and secure infrastructure.
+- Joined Rocky Linux to the Active Directory domain with realmd and sssd, verified with realm list and id. ROCKY appears in Active Directory Users and Computers.
