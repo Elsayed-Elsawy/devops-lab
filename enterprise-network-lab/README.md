@@ -87,3 +87,11 @@ I added Rocky Linux 9 to the same topology, beside Ubuntu, to learn the Red Hat 
 
 - Ubuntu: `apt`, package `apache2`
 - Rocky: `dnf`, package `httpd`
+### Rocky Linux — domain, SSH, Samba and Cockpit
+
+- Joined Rocky Linux to the `elsayed.local` Active Directory domain with `realmd` and `sssd`, and verified the computer object in Active Directory Users and Computers.
+- Gave Domain Admins sudo access on Rocky and verified it with `sudo whoami`.
+- Secured SSH with an ed25519 key for the domain user and disabled root SSH login (`PermitRootLogin no`, verified with `sshd -T`).
+- Shared a folder from Rocky with Samba in ADS mode, protected by domain credentials. Opened the share from PC01, created a file there, and verified the file on Rocky.
+- Installed the Cockpit web GUI on Rocky, opened it with the domain user, and reached it from my laptop through a FortiGate VIP and firewall policy. The GUI shows the same services and firewall rules I configured from the CLI.
+- Video (with watermark): https://www.linkedin.com/feed/update/urn:li:activity:7543802632901902336/
