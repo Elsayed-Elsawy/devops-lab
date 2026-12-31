@@ -95,3 +95,7 @@ I added Rocky Linux 9 to the same topology, beside Ubuntu, to learn the Red Hat 
 - Shared a folder from Rocky with Samba in ADS mode, protected by domain credentials. Opened the share from PC01, created a file there, and verified the file on Rocky.
 - Installed the Cockpit web GUI on Rocky, opened it with the domain user, and reached it from my laptop through a FortiGate VIP and firewall policy. The GUI shows the same services and firewall rules I configured from the CLI.
 - Video (with watermark): https://www.linkedin.com/feed/update/urn:li:activity:7543802632901902336/
+
+### From-zero rebuild — 30–31 December 2026
+
+I rebuilt the enterprise lab from zero as repetition training: FortiGate OSPF to the multilayer switch, four department VLANs, DHCP scopes from the domain controller, Rocky Linux domain join, Cockpit through a FortiGate VIP, and FortiGate syslog delivered to Rocky. Full stage report, screenshots, and video script: [rebuild-2026-12-31](rebuild-2026-12-31/README.md).
